@@ -1,0 +1,155 @@
+사진 파일 추가 방법
+1. 아래 파일명을 사용해 JPG 사진을 assets 폴더에 넣으세요.
+2. index.html과 assets 폴더를 함께 배포하세요.
+3. 웹앱의 사진 관리 기능으로 등록한 사진은 해당 브라우저에만 저장됩니다.
+
+[SCOTCH]
+royal-salute-21.jpg : 로얄 살루트 21년
+monkey-shoulder.jpg : 몽키숄더
+johnnie-walker-black.jpg : 조니워커 블랙
+[IRISH]
+jameson-6.jpg : 제임슨 6년
+jameson-black-barrel.jpg : 제임슨 블랙배럴
+bushmills-12.jpg : 부쉬밀 12년
+[SINGLE MALT]
+dalmore-12.jpg : 달모어 12년
+balvenie-12.jpg : 발베니 12년
+balvenie-14.jpg : 발베니 14년
+macallan-12.jpg : 맥켈란 12년
+glenfiddich-12.jpg : 글렌피딕 12년
+glenfiddich-15.jpg : 글렌피딕 15년
+glenfiddich-18.jpg : 글렌피딕 18년
+glenlivet-12.jpg : 글렌리벳 12년
+glengrant-15.jpg : 글렌그란츠 15년
+talisker-10.jpg : 탈리스커 10년
+laphroaig-quarter-cask.jpg : 라프로익 쿼터캐스크
+[CANADIAN]
+canadian-club-6.jpg : 캐네디언 클럽 6년
+canadian-club-12.jpg : 캐네디언 클럽 12년
+[BOURBON]
+bulleit-bourbon.jpg : 불렛 버번
+wild-turkey-8.jpg : 와일드 터키 8년
+makers-mark.jpg : 메이커스마크
+buffalo-trace.jpg : 버팔로 트레이스
+jack-daniels.jpg : 잭다니엘
+jack-daniels-honey.jpg : 잭다니엘 허니
+[TEQUILA]
+818-reposado.jpg : 818 레포사도
+1800-reposado.jpg : 호세 1800 레포사도
+jose-cuervo.jpg : 호세 쿠엘보
+[COGNAG]
+hennessy-vsop.jpg : 헤네시 VSOP
+[VODKA]
+snow-leopard-rare.jpg : 스노우 레오파드 레어
+absolut-blue.jpg : 앱솔루트 블루
+[GIN]
+hendricks.jpg : 헨드릭스
+bombay-sapphire.jpg : 봄베이 사파이어
+gordons.jpg : 고든스
+[WINE]
+russian-jack.jpg : 러시안 잭
+[LIQUEUR]
+fireball.jpg : 파이어볼
+agwa.jpg : 아그와
+jagermeister.jpg : 예거마이스터
+malibu.jpg : 말리부
+
+[BEER / DRAFT]
+beer-draft-cass.jpg : 카스 Cass
+beer-draft-red-rock.jpg : 레드락 Red Rock
+beer-draft-budweiser.jpg : 버드와이저 Budweiser
+beer-draft-guinness.jpg : 기네스 Guinness
+beer-draft-asahi.jpg : 아사히 Asahi
+[BEER / BOTTLE]
+beer-bottle-cafri.jpg : 카프리 Cafri
+beer-bottle-budweiser.jpg : 버드와이저 Budweiser
+beer-bottle-san-miguel.jpg : 산미구엘 San Miguel
+beer-bottle-stella.jpg : 스텔라 Stella
+beer-bottle-somersby.jpg : 써머스비 Somersby
+beer-bottle-corona.jpg : 코로나 Corona
+beer-bottle-tiger.jpg : 타이거 Tiger
+beer-bottle-heineken.jpg : 하이네켄 Heineken
+beer-bottle-heineken-00.jpg : 하이네켄 0.0 Heineken 0.0
+beer-bottle-hoegaarden.jpg : 호가든 Hoegaarden
+beer-bottle-desperados.jpg : 데스페라도스 Desperados
+beer-bottle-samuel-adams.jpg : 사무엘 아담스 Samuel Adams
+beer-bottle-savanna.jpg : 사바나 Savanna
+beer-bottle-erdinger-weissbier.jpg : 에딩거 바이스비어 Erdinger Weissbier
+beer-bottle-pilsner-urquell.jpg : 필스너 우르켈 Pilsner Urquell
+
+
+[COCKTAIL]
+보드카 토닉 / Vodka Tonic : cocktail-vodka-tonic.jpg
+보드카 오렌지 / Vodka Orange : cocktail-vodka-orange.jpg
+보드카 크랜베리 / Vodka Cranberry : cocktail-vodka-cranberry.jpg
+진 토닉 / Gin Tonic : cocktail-gin-tonic.jpg
+럼 콕 / Rum Coke : cocktail-rum-coke.jpg
+깔루아 밀크 / Kahlua Milk : cocktail-kahlua-milk.jpg
+깔루아 진저에일 / Kahlua Gingerale : cocktail-kahlua-gingerale.jpg
+데킬라 선라이즈 / Tequila Sunrise : cocktail-tequila-sunrise.jpg
+도쿄 아이스티 / Tokyo Iced Tea : cocktail-tokyo-iced-tea.jpg
+동해 / East Sea : cocktail-east-sea.jpg
+드럼통 / Drum-tong : cocktail-drum-tong.jpg
+롱 아일랜드 아이스티 / Long Island Iced Tea : cocktail-long-island-iced-tea.jpg
+롱 비치 아이스티 / Long Beach Iced Tea : cocktail-long-beach-iced-tea.jpg
+몽환의 숲 / Forest of Phantasm : cocktail-forest-of-phantasm.jpg
+미도리 사워 / Midori Sour : cocktail-midori-sour.jpg
+리치 크러쉬 / Rychee Crush : cocktail-rychee-crush.jpg
+베일리스 밀크 / Bailey's Milk : cocktail-bailey-s-milk.jpg
+블랙 러시안 / Black Russian : cocktail-black-russian.jpg
+블랙홀 / Blackhole : cocktail-blackhole.jpg
+블루 라군 / Blue Lagoon : cocktail-blue-lagoon.jpg
+블루 사파이어 / Blue Sapphire : cocktail-blue-sapphire.jpg
+블루 하와이 / Blue Hawaii : cocktail-blue-hawaii.jpg
+섹스 온 더 비치 / Sex on the Beach : cocktail-sex-on-the-beach.jpg
+싱가폴 슬링 / Singapore Sling : cocktail-singapore-sling.jpg
+우우 / Woo Woo : cocktail-woo-woo.jpg
+위스키 하이볼 / Whiskey Highball : cocktail-whiskey-highball.jpg
+일렉트릭 레몬에이드 / Electric Lemonade : cocktail-electric-lemonade.jpg
+잭 콕 / Jack Coke : cocktail-jack-coke.jpg
+준 벅 / June Bug : cocktail-june-bug.jpg
+카시스 프라페 / Cassis Frappe : cocktail-cassis-frappe.jpg
+캄파리 소다 / Campari Soda : cocktail-campari-soda.jpg
+쿠바 리브레 / Cuba Libre : cocktail-cuba-libre.jpg
+퍼지 네이블 / Fuzzy Navel : cocktail-fuzzy-navel.jpg
+피치 크러쉬 / Peach Crush : cocktail-peach-crush.jpg
+화이트 러시안 / White Russian : cocktail-white-russian.jpg
+가미가제 / Kamikaze : cocktail-kamikaze.jpg
+갓 파더 / God Father : cocktail-god-father.jpg
+갓 마더 / God Mother : cocktail-god-mother.jpg
+김렛 / Gimlet : cocktail-gimlet.jpg
+네그로니 / Negroni : cocktail-negroni.jpg
+다이키리 / Daiquiri : cocktail-daiquiri.jpg
+닥터 킬러 / Dr.Killer : cocktail-dr-killer.jpg
+더티 마티니 / Dirty Martini : cocktail-dirty-martini.jpg
+도화 / Peach Flower : cocktail-peach-flower.jpg
+러스티 네일 / Rusty Nail : cocktail-rusty-nail.jpg
+마가리타 / Margarita : cocktail-margarita.jpg
+마티니 / Martini : cocktail-martini.jpg
+맨하탄 / Manhattan : cocktail-manhattan.jpg
+모스코 뮬 / Moscow Mule : cocktail-moscow-mule.jpg
+불바르디에 / Boulevardier : cocktail-boulevardier.jpg
+애플 마티니 / Apple Martini : cocktail-apple-martini.jpg
+에스프레소 마티니 / Espresso Martini : cocktail-espresso-martini.jpg
+예거리타 / Jagerita : cocktail-jagerita.jpg
+옥보단 / Sex and Gen : cocktail-sex-and-gen.jpg
+오르가즘 / Orgasm : cocktail-orgasm.jpg
+올드 패션드 / Old Fashioned : cocktail-old-fashioned.jpg
+와일드 플라워 / Wild Flower : cocktail-wild-flower.jpg
+위스키 사워 / Whiskey Sour : cocktail-whiskey-sour.jpg
+진 피즈 / Gin Fizz : cocktail-gin-fizz.jpg
+카카오 피즈 / Cacao Fizz : cocktail-cacao-fizz.jpg
+카타르시스 / Katharsis : cocktail-katharsis.jpg
+코스모폴리탄 / Cosmopolitan : cocktail-cosmopolitan.jpg
+키스 오브 파이어 / Kiss of Fire : cocktail-kiss-of-fire.jpg
+파우스트 / Faust : cocktail-faust.jpg
+피나 콜라다 / Pina Colada : cocktail-pina-colada.jpg
+A.M.F / Adios Mother Fucker : cocktail-adios-mother-fucker.jpg
+곰돌이 푸 / Winnie the Pooh : cocktail-winnie-the-pooh.jpg
+엄마 나 집에 안 가 / I'm not going home, mama. : cocktail-i-m-not-going-home-mama.jpg
+로드킹 레몬에이드 / Roadking Lemonade : cocktail-roadking-lemonade.jpg
+버진 피나 콜라다 / Virgin Pina Colada : cocktail-virgin-pina-colada.jpg
+신데렐라 / Cinderella : cocktail-cinderella.jpg
+애플통통 / Apple Tong Tong : cocktail-apple-tong-tong.jpg
+씨브리즈 / Sea Breeze : cocktail-sea-breeze.jpg
+핑크퐁 / Pink Pong : cocktail-pink-pong.jpg
