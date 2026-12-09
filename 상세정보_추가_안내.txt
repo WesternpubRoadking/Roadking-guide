@@ -1,0 +1,1 @@
+index.html의 items 배열에서 상품 id별 description(문자열 또는 ko/en/mn/ru 객체), details(문자열 또는 다국어 객체), abv(숫자)를 추가할 수 있습니다. 칵테일은 base, sweetness, freshness, strength도 지원합니다. 기존 상품 id를 유지하세요.
